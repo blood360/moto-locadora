@@ -1,0 +1,8 @@
+/* Estilos específicos para a página de Acidentes */
+.acidentes-container {
+  padding: 2rem;
+}
+
+.form-acidentes textarea {
+  min-height: 100px;
+}

@@ -1,0 +1,8 @@
+/* Estilos específicos para a página de Manutenção */
+.manutencao-container {
+  padding: 2rem;
+}
+
+.form-manutencao textarea {
+  min-height: 100px;
+}
